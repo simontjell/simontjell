@@ -40,6 +40,13 @@
 - [gutenberg-tui](https://github.com/simontjell/gutenberg-tui) – 📚 snappy terminal client for the Project Gutenberg library
 - [hntui-recap](https://github.com/simontjell/hntui-recap) – browse Hacker News like a hacker, from the terminal. I extended it with Claude-based summaries
 - [nemlig-cli](https://github.com/simontjell/nemlig-cli) – command-line client for a Danish online grocery store
+- [nemlig-skill](https://github.com/simontjell/nemlig-skill) – 🛒 Claude skill for searching products and managing the basket at a Danish online grocery store
+- [afkastforventninger](https://github.com/simontjell/afkastforventninger) – 📈 the Danish Council for Return Expectations' figures as a static JSON API on GitHub Pages, with an OpenAPI schema
+- [kkmindetavler](https://github.com/simontjell/kkmindetavler) – 🪧 interactive map of ~290 memorial plaques in Copenhagen, geocoded from the city library's list
+- [DaimiData](https://github.com/simontjell/DaimiData) – 🎓 PhD supervision lineages at Aarhus University's CS department, scraped and rebuilt daily
+- [afsides.dk](https://afsides.dk) – 🏕️ how far is it to the nearest dwelling? A map of remoteness in Denmark
+- [SimpleSynthSeq](https://github.com/simontjell/SimpleSynthSeq) – 🎹 browser step sequencer with a built-in FM synth, pure Web Audio
+- [AirConnectBootstrapper](https://github.com/simontjell/AirConnectBootstrapper) – 📡 one command to turn a Raspberry Pi into an AirPlay bridge for Google Cast devices
 - [ReachableZipCode](https://github.com/simontjell/ReachableZipCode) – 🚲 .NET CLI for finding Danish zip codes within reach of an address
 - [OnePasswordBash](https://github.com/simontjell/OnePasswordBash) – 🔐 quick password access from the shell via the 1Password CLI
 
